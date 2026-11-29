@@ -24,7 +24,8 @@ Une prairie dans les montagnes : sommets violets enneigés, sapins, fleurs sauva
 - la grange rouge de Lulu, le grand chêne, le verger de pommiers, la mare aux grenouilles, la colline aux étoiles,
   la forêt de sapins, la cascade, le moulin à vent…
 - **le verger d'automne** (épisode 1) : le grand pommier aux feuilles orange, le tas de feuilles dessous, le petit
-  moulin à vent blanc au toit rouge sur la colline à gauche, des citrouilles dans l'herbe. Invente de nouveaux coins au fil des épisodes et note-les ici.
+  moulin à vent blanc au toit rouge sur la colline à gauche, des citrouilles dans l'herbe.
+- **la colline enneigée** (épisode 2) : grande pente blanche à droite de la prairie, sapins enneigés au sommet, la grange rouge de Lulu au loin (toit enneigé), un tas de neige moelleux au pied ; on y fait de la luge. Invente de nouveaux coins au fil des épisodes et note-les ici.
 Les saisons et la météo changent (soleil, pluie, vent, neige, nuit étoilée, arc-en-ciel, automne…) : c'est ce qui
 rend chaque épisode différent visuellement.
 
@@ -48,3 +49,4 @@ revenir plus tard : ajoute-le alors au tableau « Invités récurrents » ci-des
 |---|---|---|---|---|
 | pilote (Short) | 2026-11-27 | Nuno and the Little Stream | — (Lulu y apparaît pour la 1re fois) | le ruisseau, matin de printemps |
 | 1 | 2026-11-28 | Pom and the Red Apple | Pom, un petit hérisson (feuille verte piquée sur le dos) | le verger d'automne, après-midi venteux |
+| 2 | 2026-11-29 | Mimi and the Snowy Hill | Mimi, une petite lapine caramel (écharpe vert menthe) avec une luge rouge | la colline enneigée, premier matin de neige (Flutter porte une petite écharpe bleue) |
